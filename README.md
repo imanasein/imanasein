@@ -31,3 +31,7 @@ Technologies and tools I’m proficient with:
 ![MVP](https://img.shields.io/badge/MVP-805ACD?style=for-the-badge)
 ![Flexbox](https://img.shields.io/badge/Flexbox-3068B0?style=for-the-badge)
 ![Grid](https://img.shields.io/badge/Grid-6C63FF?style=for-the-badge)
+
+## Connect with me
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white&style=flat)](https://t.me/@karlos_dev123)
+
